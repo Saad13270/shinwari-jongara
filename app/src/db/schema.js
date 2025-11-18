@@ -1,0 +1,48 @@
+export const schema = {
+  restaurants: {
+    id: 'string',
+    name: 'string',
+    description: 'string',
+    address: 'string',
+    contact: 'json',
+    opening_hours: 'json',
+  },
+  menu_categories: {
+    id: 'string',
+    name: 'string',
+    order_index: 'number',
+  },
+  menu_items: {
+    id: 'string',
+    category_id: 'string',
+    name: 'string',
+    description: 'string',
+    price: 'number',
+    images: 'string[]',
+    videos: 'string[]',
+    tags: 'string[]',
+    is_available: 'boolean',
+  },
+  orders: {
+    id: 'string',
+    customer_id: 'string',
+    items: 'json',
+    payment_status: 'string',
+    order_status: 'string',
+    delivery_type: 'string',
+    timestamp: 'datetime',
+  },
+  reservations: {
+    id: 'string',
+    customer: 'json',
+    date_time: 'datetime',
+    pax: 'number',
+    status: 'string',
+  },
+  gallery: {
+    id: 'string',
+    type: 'string',
+    url: 'string',
+    caption: 'string',
+  },
+};
